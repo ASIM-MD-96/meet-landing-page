@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.mobile-footer {
+    background-image: url('../assets/desktop/image-footer.jpg');
+    background-size: cover;
+}
+
+@media(max-width: 576px) {
+.mobile-footer {
+    background-image: url('../assets/mobile/image-footer.jpg');
+    background-size: cover;
+}
+}
